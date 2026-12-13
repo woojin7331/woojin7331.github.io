@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WJ_dev · Domino Rush</title>
+<meta name="description" content="Domino Rush: Idle Domino (와르르 도미노) — 탭 한 번, 구슬 하나로 시작하는 도미노 연쇄 방치형 게임.">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8f0,#1d1626);--card:light-dark(#fff,#2a2136);--ink:light-dark(#2b2140,#f3ecff);--soft:light-dark(#6b5f7a,#c9bfd8);--acc:#ff6b4a;--line:light-dark(#f0e2d6,#3a2f48)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+.hero{background:linear-gradient(160deg,#ff8a4a,#ff5a6e);color:#fff;padding:48px 20px 56px}
+.wrap{max-width:1000px;margin:0 auto}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center}
+.app{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+.app img{width:88px;height:88px;border-radius:22px;box-shadow:0 8px 0 rgba(0,0,0,.15)}
+h1{font:400 clamp(34px,6vw,52px)/1.05 Jua,"Noto Sans KR",sans-serif;margin:0}
+.ko{font:400 22px Jua,sans-serif;opacity:.95}
+.lead{font-size:18px;margin:0 0 22px;max-width:30em}
+.badge{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:24px;background:#2b2140;color:#fff;font-weight:700;text-decoration:none}
+.phones{display:flex;gap:12px;justify-content:center}
+.phones img{width:31%;border-radius:18px;border:4px solid #2b2140;box-shadow:0 10px 0 rgba(0,0,0,.18)}
+.phones img:nth-child(2){transform:translateY(-16px)}
+section{padding:40px 20px}
+h2{font:400 28px/1.2 Jua,"Noto Sans KR",sans-serif;margin:0 0 16px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.feat div{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px}
+.feat b{display:block;font-size:17px;margin-bottom:4px}
+.feat p{margin:0;color:var(--soft);font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;border:2px solid var(--acc);text-decoration:none;font-weight:700}
+footer{padding:24px 20px 40px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:720px){.hero .wrap{grid-template-columns:1fr}.phones{order:-1}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="app"><img src="icon-192.png" alt="Domino Rush 아이콘"><div><h1>Domino Rush</h1><div class="ko">와르르 도미노</div></div></div>
+    <p class="lead">탭 한 번, 구슬 하나. 와르르 쓰러지는 도미노가 골드가 되는 방치형 게임.<br>One tap, one ball — topple endless dominoes from your backyard all the way to Pluto.</p>
+    <span class="badge">Google Play 출시 예정 · Coming soon</span>
+  </div>
+  <div class="phones">
+    <img src="shot1.jpg" alt="공원 스테이지 타이틀 화면">
+    <img src="shot2.jpg" alt="크리스마스 이벤트 스테이지">
+    <img src="shot3.jpg" alt="토성 스테이지 연쇄 장면">
+  </div>
+</div></header>
+
+<section><div class="wrap">
+  <h2>게임 소개 · About</h2>
+  <div class="feat">
+    <div><b>💥 와르르 연쇄</b><p>구슬을 던지고 연타로 끝까지 밀어붙이기. 콤보와 피버, 폭탄·황금 도미노.</p></div>
+    <div><b>🌍 → 🪐 70스테이지</b><p>지구 50스테이지에서 수성·토성·명왕성까지 우주 20스테이지.</p></div>
+    <div><b>🎄 주간 이벤트</b><p>크리스마스, 할로윈, 벚꽃 축제, 보스 러시… 매주 바뀌는 이벤트 스테이지.</p></div>
+    <div><b>💤 방치 성장</b><p>업그레이드 트리, 환생, 도감, 쉬는 동안에도 쌓이는 오프라인 수익.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>정책 · Policies</h2>
+  <div class="links">
+    <a href="privacy/">개인정보처리방침</a>
+    <a href="privacy/#en">Privacy Policy</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  개발자 WJ_dev · 문의: <a href="mailto:eubb0349@gmail.com">eubb0349@gmail.com</a><br>
+  © 2026 WJ_dev
+</div></footer>
+</body>
+</html>
